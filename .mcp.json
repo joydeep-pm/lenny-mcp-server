@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lenny-insights": {
+      "command": "/Users/joy/Projects/lenny-mcp-server/venv/bin/python",
+      "args": ["/Users/joy/Projects/lenny-mcp-server/main.py"]
+    }
+  }
+}

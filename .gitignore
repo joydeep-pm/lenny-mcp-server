@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.DS_Store
+.env
+*.log
+# If you want to keep the transcripts private, uncomment the line below:
+# data/
